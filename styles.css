@@ -49,12 +49,16 @@ a {
 
 .contenido {
     width: 100%;
-    position: relative;
-    margin-bottom: 200px;
+}
+
+.contenido::after {
+    content: "";
+    display: block;
+    clear: both;
 }
 
 .columna-principal {
-    width: 1000%;
+    width: 100%;
 }
 
 .tarjeta {
@@ -75,9 +79,6 @@ a {
     padding: 1rem;
     width: 100%;
     height: 200px;
-    position: fixed;
-    bottom: 0;
-    max-width: 1280px;
 }
 
 
@@ -85,13 +86,6 @@ a {
 @media (min-width: 768px) {
 
     /* Aqui inician los estilos para tablets */
-    .contenido aside {
-        position: absolute;
-        top: 0;
-        right: 0;
-        height: 100%;
-        width: 30%;
-    }
 
     .encabezado {
         background-color: #e869cc;
@@ -104,6 +98,8 @@ a {
     .barra-lateral {
         background-color: #0368fff6;
         width: 30%;
+        height: 600px;
+        float: right;
     }
 
     .pie-de-pagina {
@@ -112,13 +108,7 @@ a {
 
     .columna-principal {
         width: 70%;
-    }
-
-    .contenido aside {
-        position: absolute;
-        top: 0;
-        right: 0;
-        height: 100%;
+        float: left;
     }
 
     /* Aqui terminan los estilos para tablets */
