@@ -6,6 +6,7 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    transition: all 2s ease;
 }
 
 html {
@@ -33,7 +34,7 @@ a {
     color: inherit;
 }
 
-.contenedor {
+#encapsulado {
     max-width: 1280px;
     text-align: center;
     margin: 0 auto;
@@ -48,10 +49,12 @@ a {
 
 .contenido {
     width: 100%;
+    position: relative;
+    margin-bottom: 200px;
 }
 
 .columna-principal {
-    width: 70%;
+    width: 1000%;
 }
 
 .tarjeta {
@@ -64,7 +67,7 @@ a {
 .barra-lateral {
     background-color: #07fb79;
     padding: 1rem;
-    width: 30%;
+    width: 100%;
 }
 
 .pie-de-pagina {
@@ -72,4 +75,111 @@ a {
     padding: 1rem;
     width: 100%;
     height: 200px;
+    position: fixed;
+    bottom: 0;
+    max-width: 1280px;
+}
+
+
+
+@media (min-width: 768px) {
+
+    /* Aqui inician los estilos para tablets */
+    .contenido aside {
+        position: absolute;
+        top: 0;
+        right: 0;
+        height: 100%;
+        width: 30%;
+    }
+
+    .encabezado {
+        background-color: #e869cc;
+    }
+
+    .tarjeta {
+        background-color: #d8d1bd;
+    }
+
+    .barra-lateral {
+        background-color: #0368fff6;
+        width: 30%;
+    }
+
+    .pie-de-pagina {
+        background-color: #d87173;
+    }
+
+    .columna-principal {
+        width: 70%;
+    }
+
+    .contenido aside {
+        position: absolute;
+        top: 0;
+        right: 0;
+        height: 100%;
+    }
+
+    /* Aqui terminan los estilos para tablets */
+}
+
+@media (min-width: 1024px) {
+    .encabezado {
+        background-color: #69e8dd;
+    }
+
+    .tarjeta {
+        background-color: #55420f;
+    }
+
+    .barra-lateral {
+        background-color: #ff3503f6;
+        width: 30%;
+    }
+
+    .pie-de-pagina {
+        background-color: #8071d8;
+    }
+
+}
+
+@media (min-width: 1440px) {
+    .encabezado {
+        background-color: #c69dee;
+    }
+
+    .tarjeta {
+        background-color: #550f0f;
+    }
+
+    .barra-lateral {
+        background-color: #ff0381f6;
+        width: 30%;
+    }
+
+    .pie-de-pagina {
+        background-color: #727a21;
+    }
+
+}
+
+@media (min-width: 1920px) {
+    .encabezado {
+        background-color: #97c697;
+    }
+
+    .tarjeta {
+        background-color: #15550f;
+    }
+
+    .barra-lateral {
+        background-color: #eeff03f6;
+        width: 30%;
+    }
+
+    .pie-de-pagina {
+        background-color: #77217a;
+    }
+
 }
