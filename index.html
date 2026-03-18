@@ -5,33 +5,38 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ejercicio de Estructuras CSS</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/flexboxgrid/6.3.1/flexboxgrid.min.css">
     <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
-    <main id=encapsulado>
+    <main id="encapsulado">
         <div class="contenedor">
 
-            <header class="encabezado">
-                Encabezado
+            <header class="encabezado row">
+                <div class="col-xs-12">
+                    Encabezado
+                </div>
             </header>
 
-            <main class="contenido">
+            <main class="contenido row">
 
-                <section class="columna-principal">
+                <section class="columna-principal col-xs-12 col-md-8">
                     <div class="tarjeta">Caja 1</div>
                     <div class="tarjeta">Caja 2</div>
                     <div class="tarjeta">Caja 3</div>
                 </section>
 
-                <aside class="barra-lateral">
+                <aside class="barra-lateral col-xs-12 col-md-4">
                     Barra Lateral
                 </aside>
 
             </main>
 
-            <footer class="pie-de-pagina">
-                Pie de Página
+            <footer class="pie-de-pagina row">
+                <div class="col-xs-12">
+                    Pie de Página
+                </div>
             </footer>
 
         </div>

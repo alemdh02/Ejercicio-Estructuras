@@ -24,6 +24,15 @@ img {
     display: block;
 }
 
+.row {
+    margin-right: 0;
+    margin-left: 0;
+}
+
+.columna-principal {
+    padding: 0;
+}
+
 ul,
 ol {
     list-style: none;
@@ -47,13 +56,8 @@ a {
     height: 200px;
 }
 
-.contenido {
-    width: 100%;
-}
+/* .contenido y .columna-principal: layout controlado por Flexbox Grid (row, col-xs-12, col-md-8) */
 
-.columna-principal {
-    width: 100%;
-}
 
 .tarjeta {
     background-color: #fac403;
@@ -65,7 +69,7 @@ a {
 .barra-lateral {
     background-color: #07fb79;
     padding: 1rem;
-    width: 100%;
+    /* Ancho controlado por col-xs-12 / col-md-4 de Flexbox Grid */
 }
 
 .pie-de-pagina {
@@ -80,11 +84,7 @@ a {
 @media (min-width: 768px) {
 
     /* Aqui inician los estilos para tablets */
-
-    .contenido {
-        display: flex;
-        flex-wrap: wrap;
-    }
+    /* Flexbox Grid se encarga del layout con col-md-8 y col-md-4 */
 
     .encabezado {
         background-color: #e869cc;
@@ -96,7 +96,6 @@ a {
 
     .barra-lateral {
         background-color: #0368fff6;
-        width: 30%;
         height: 600px;
     }
 
@@ -105,7 +104,7 @@ a {
     }
 
     .columna-principal {
-        width: 70%;
+        padding-right: .5rem;
     }
 
     /* Aqui terminan los estilos para tablets */
@@ -122,7 +121,6 @@ a {
 
     .barra-lateral {
         background-color: #ff3503f6;
-        width: 30%;
     }
 
     .pie-de-pagina {
@@ -142,7 +140,6 @@ a {
 
     .barra-lateral {
         background-color: #ff0381f6;
-        width: 30%;
     }
 
     .pie-de-pagina {
@@ -162,7 +159,6 @@ a {
 
     .barra-lateral {
         background-color: #eeff03f6;
-        width: 30%;
     }
 
     .pie-de-pagina {
